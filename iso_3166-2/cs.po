@@ -17,7 +17,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2026-11-15 12:26+0000\n"
+"PO-Revision-Date: 2026-12-21 20:51+0000\n"
 "Last-Translator: Jindřich Šesták <khagaroth@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/iso-codes/iso-3166-"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Name for AD-02
 msgid "Canillo"
@@ -3213,9 +3213,8 @@ msgid "Guaviare"
 msgstr "Zaire"
 
 #. Name for CO-HUI
-#, fuzzy
 msgid "Huila"
-msgstr "KMail"
+msgstr ""
 
 #. Name for CO-LAG
 msgid "La Guajira"
@@ -3507,8 +3506,6 @@ msgid "Keryneia"
 msgstr ""
 
 #. Name for CZ-10
-#, fuzzy
-#| msgid "Praha, hlavní město"
 msgid "Praha, Hlavní město"
 msgstr "Praha, hlavní město"
 
@@ -3549,12 +3546,10 @@ msgid "Nymburk"
 msgstr "Nymburk"
 
 #. Name for CZ-209
-#, fuzzy
 msgid "Praha-východ"
 msgstr "Praha-východ"
 
 #. Name for CZ-20A
-#, fuzzy
 msgid "Praha-západ"
 msgstr "Praha-západ"
 
@@ -3611,17 +3606,14 @@ msgid "Klatovy"
 msgstr "Klatovy"
 
 #. Name for CZ-323
-#, fuzzy
 msgid "Plzeň-město"
 msgstr "Plzeň-město"
 
 #. Name for CZ-324
-#, fuzzy
 msgid "Plzeň-jih"
 msgstr "Plzeň-jih"
 
 #. Name for CZ-325
-#, fuzzy
 msgid "Plzeň-sever"
 msgstr "Plzeň-sever"
 
@@ -3746,10 +3738,8 @@ msgid "Ústí nad Orlicí"
 msgstr "Ústí nad Orlicí"
 
 #. Name for CZ-63
-#, fuzzy
-#| msgid "Vysočina"
 msgid "Kraj Vysočina"
-msgstr "Vysočina"
+msgstr "Kraj Vysočina"
 
 #. Name for CZ-631
 msgid "Havlíčkův Brod"
@@ -3768,8 +3758,6 @@ msgid "Třebíč"
 msgstr "Třebíč"
 
 #. Name for CZ-635
-#, fuzzy
-#| msgid "Žd’ár nad Sázavou"
 msgid "Žďár nad Sázavou"
 msgstr "Žďár nad Sázavou"
 
@@ -3818,10 +3806,8 @@ msgid "Olomouc"
 msgstr "Olomouc"
 
 #. Name for CZ-713
-#, fuzzy
-#| msgid "Prostĕjov"
 msgid "Prostějov"
-msgstr "Prostĕjov"
+msgstr "Prostějov"
 
 #. Name for CZ-714
 msgid "Přerov"
@@ -3836,16 +3822,12 @@ msgid "Zlínský kraj"
 msgstr "Zlínský kraj"
 
 #. Name for CZ-721
-#, fuzzy
-#| msgid "Kromĕříž"
 msgid "Kroměříž"
-msgstr "Kromĕříž"
+msgstr "Kroměříž"
 
 #. Name for CZ-722
-#, fuzzy
-#| msgid "Uherské Hradištĕ"
 msgid "Uherské Hradiště"
-msgstr "Uherské Hradištĕ"
+msgstr "Uherské Hradiště"
 
 #. Name for CZ-723
 msgid "Vsetín"
@@ -3864,7 +3846,6 @@ msgid "Bruntál"
 msgstr "Bruntál"
 
 #. Name for CZ-802
-#, fuzzy
 msgid "Frýdek-Místek"
 msgstr "Frýdek - Místek"
 
@@ -3881,13 +3862,12 @@ msgid "Opava"
 msgstr "Opava"
 
 #. Name for CZ-806
-#, fuzzy
 msgid "Ostrava-město"
 msgstr "Ostrava - město"
 
 #. Name for DE-BB
 msgid "Brandenburg"
-msgstr ""
+msgstr "Braniborsko"
 
 #. Name for DE-BE
 msgid "Berlin"
@@ -3895,63 +3875,59 @@ msgstr "Berlín"
 
 #. Name for DE-BW
 msgid "Baden-Württemberg"
-msgstr ""
+msgstr "Bádensko-Württembersko"
 
 #. Name for DE-BY
-#, fuzzy
 msgid "Bayern"
-msgstr "Bahrain"
+msgstr "Bavorsko"
 
 #. Name for DE-HB
-#, fuzzy
 msgid "Bremen"
-msgstr "Yemen"
+msgstr "Brémy"
 
 #. Name for DE-HE
 msgid "Hessen"
-msgstr ""
+msgstr "Hesensko"
 
 #. Name for DE-HH
 msgid "Hamburg"
-msgstr "Hamburg"
+msgstr "Hamburk"
 
 #. Name for DE-MV
 msgid "Mecklenburg-Vorpommern"
-msgstr ""
+msgstr "Meklenbursko-Přední Pomořansko"
 
 #. Name for DE-NI
 msgid "Niedersachsen"
-msgstr ""
+msgstr "Dolní Sasko"
 
 #. Name for DE-NW
 msgid "Nordrhein-Westfalen"
-msgstr ""
+msgstr "Severní Porýní-Vestfálsko"
 
 #. Name for DE-RP
 msgid "Rheinland-Pfalz"
-msgstr ""
+msgstr "Porýní-Falc"
 
 #. Name for DE-SH
 msgid "Schleswig-Holstein"
-msgstr ""
+msgstr "Šlesvicko-Holštýnsko"
 
 #. Name for DE-SL
-#, fuzzy
 msgid "Saarland"
-msgstr "Maryland"
+msgstr "Sársko"
 
 #. Name for DE-SN
-#, fuzzy
 msgid "Sachsen"
-msgstr "Saskatchewan"
+msgstr "Sasko"
 
 #. Name for DE-ST
 msgid "Sachsen-Anhalt"
-msgstr ""
+msgstr "Sasko-Anhaltsko"
 
 #. Name for DE-TH
 msgid "Thüringen"
-msgstr ""
+msgstr "Durynsko"
 
 #. Name for DJ-AR
 #, fuzzy
@@ -4392,9 +4368,8 @@ msgid "Tipaza"
 msgstr ""
 
 #. Name for DZ-43
-#, fuzzy
 msgid "Mila"
-msgstr "KMail"
+msgstr ""
 
 #. Name for DZ-44
 msgid "Aïn Defla"
@@ -6199,33 +6174,31 @@ msgstr ""
 
 #. Name for GB-ABD
 msgid "Aberdeenshire"
-msgstr ""
+msgstr "Aberdeenshire"
 
 #. Name for GB-ABE
 msgid "Aberdeen City"
-msgstr ""
+msgstr "Aberdeen"
 
 #. Name for GB-AGB
 msgid "Argyll and Bute"
-msgstr ""
+msgstr "Argyll a Bute"
 
 #. Name for GB-AGY
 msgid "Isle of Anglesey [Sir Ynys Môn GB-YNM]"
-msgstr ""
+msgstr "Anglesey [Ynys Môn]"
 
 #. Name for GB-AND
-#, fuzzy
 msgid "Ards and North Down"
-msgstr "North Dakota"
+msgstr ""
 
 #. Name for GB-ANN
 msgid "Antrim and Newtownabbey"
 msgstr ""
 
 #. Name for GB-ANS
-#, fuzzy
 msgid "Angus"
-msgstr "Anguilla"
+msgstr "Angus"
 
 #. Name for GB-BAS
 msgid "Bath and North East Somerset"
@@ -6240,102 +6213,92 @@ msgid "Bournemouth, Christchurch and Poole"
 msgstr ""
 
 #. Name for GB-BDF
-#, fuzzy
 msgid "Bedford"
-msgstr "Barbados"
+msgstr "Bedford"
 
 #. Name for GB-BDG
 msgid "Barking and Dagenham"
-msgstr ""
+msgstr "Barking a Dagenham"
 
 #. Name for GB-BEN
-#, fuzzy
 msgid "Brent"
-msgstr "Benin"
+msgstr "Brent"
 
 #. Name for GB-BEX
-#, fuzzy
 msgid "Bexley"
-msgstr "Belize"
+msgstr "Bexley"
 
 #. Name for GB-BFS
-#, fuzzy
-#| msgid "Belfast"
 msgid "Belfast City"
 msgstr "Belfast"
 
 #. Name for GB-BGE
 msgid "Bridgend [Pen-y-bont ar Ogwr GB-POG]"
-msgstr ""
+msgstr "Bridgend [Pen-y-bont ar Ogwr]"
 
 #. Name for GB-BGW
 msgid "Blaenau Gwent"
 msgstr ""
 
 #. Name for GB-BIR
-#, fuzzy
 msgid "Birmingham"
-msgstr "Wyoming"
+msgstr "Birmingham"
 
 #. Name for GB-BKM
 msgid "Buckinghamshire"
-msgstr ""
+msgstr "Buckinghamshire"
 
 #. Name for GB-BNE
-#, fuzzy
 msgid "Barnet"
-msgstr "Bahrain"
+msgstr "Barnet"
 
 #. Name for GB-BNH
 msgid "Brighton and Hove"
-msgstr ""
+msgstr "Brighton a Hove"
 
 #. Name for GB-BNS
 msgid "Barnsley"
-msgstr ""
+msgstr "Barnsley"
 
 #. Name for GB-BOL
 msgid "Bolton"
-msgstr ""
+msgstr "Bolton"
 
 #. Name for GB-BPL
 msgid "Blackpool"
-msgstr ""
+msgstr "Blackpool"
 
 #. Name for GB-BRC
 msgid "Bracknell Forest"
 msgstr ""
 
 #. Name for GB-BRD
-#, fuzzy
 msgid "Bradford"
-msgstr "Barbados"
+msgstr "Bradford"
 
 #. Name for GB-BRY
 msgid "Bromley"
-msgstr ""
+msgstr "Bromley"
 
 #. Name for GB-BST
 msgid "Bristol, City of"
 msgstr "Bristol, město"
 
 #. Name for GB-BUR
-#, fuzzy
 msgid "Bury"
-msgstr "Turkey"
+msgstr "Bury"
 
 #. Name for GB-CAM
 msgid "Cambridgeshire"
-msgstr ""
+msgstr "Cambridgeshire"
 
 #. Name for GB-CAY
 msgid "Caerphilly [Caerffili GB-CAF]"
-msgstr ""
+msgstr "Caerphilly [Caerffili]"
 
 #. Name for GB-CBF
-#, fuzzy
 msgid "Central Bedfordshire"
-msgstr "Zrušit"
+msgstr ""
 
 #. Name for GB-CCG
 msgid "Causeway Coast and Glens"
@@ -6343,81 +6306,71 @@ msgstr ""
 
 #. Name for GB-CGN
 msgid "Ceredigion [Sir Ceredigion]"
-msgstr ""
+msgstr "Ceredigion [Sir Ceredigion]"
 
 #. Name for GB-CHE
-#, fuzzy
 msgid "Cheshire East"
-msgstr "Chile"
+msgstr ""
 
 #. Name for GB-CHW
 msgid "Cheshire West and Chester"
 msgstr ""
 
 #. Name for GB-CLD
-#, fuzzy
 msgid "Calderdale"
-msgstr "Cape Verde"
+msgstr ""
 
 #. Name for GB-CLK
 msgid "Clackmannanshire"
-msgstr ""
+msgstr "Clackmannanshire"
 
 #. Name for GB-CMA
-#, fuzzy
 msgid "Cumbria"
-msgstr "Cuba"
+msgstr "Cumbria"
 
 #. Name for GB-CMD
-#, fuzzy
 msgid "Camden"
-msgstr "Cameroon"
+msgstr "Camden"
 
 #. Name for GB-CMN
 msgid "Carmarthenshire [Sir Gaerfyrddin GB-GFY]"
-msgstr ""
+msgstr "Carmarthenshire [Sir Gaerfyrddin]"
 
 #. Name for GB-CON
 msgid "Cornwall"
-msgstr ""
+msgstr "Cornwall"
 
 #. Name for GB-COV
-#, fuzzy
 msgid "Coventry"
-msgstr "Firma"
+msgstr "Coventry"
 
 #. Name for GB-CRF
-#, fuzzy
 msgid "Cardiff [Caerdydd GB-CRD]"
-msgstr "Mali"
+msgstr "Cardiff [Caerdydd]"
 
 #. Name for GB-CRY
-#, fuzzy
 msgid "Croydon"
-msgstr "Cameroon"
+msgstr "Croydon"
 
 #. Name for GB-CWY
-#, fuzzy
 msgid "Conwy"
-msgstr "Firma"
+msgstr "Conwy"
 
 #. Name for GB-DAL
-#, fuzzy
 msgid "Darlington"
-msgstr "Washington"
+msgstr "Darlington"
 
 #. Name for GB-DBY
 msgid "Derbyshire"
-msgstr ""
+msgstr "Derbyshire"
 
 #. Name for GB-DEN
 msgid "Denbighshire [Sir Ddinbych GB-DDB]"
-msgstr ""
+msgstr "Denbighshire [Sir Ddinbych]"
 
 #. Name for GB-DER
-#, fuzzy
 msgid "Derby"
-msgstr "Kenya"
+msgstr "Derby"
 
 #. Name for GB-DEV
 msgid "Devon"
@@ -6425,19 +6378,19 @@ msgstr "Devon"
 
 #. Name for GB-DGY
 msgid "Dumfries and Galloway"
-msgstr ""
+msgstr "Dumfries a Galloway"
 
 #. Name for GB-DNC
 msgid "Doncaster"
-msgstr ""
+msgstr "Doncaster"
 
 #. Name for GB-DND
 msgid "Dundee City"
-msgstr ""
+msgstr "Dundee"
 
 #. Name for GB-DOR
 msgid "Dorset"
-msgstr ""
+msgstr "Dorset"
 
 #. Name for GB-DRS
 msgid "Derry and Strabane"
@@ -6445,52 +6398,47 @@ msgstr ""
 
 #. Name for GB-DUD
 msgid "Dudley"
-msgstr ""
+msgstr "Dudley"
 
 #. Name for GB-DUR
-#, fuzzy
 msgid "Durham, County"
-msgstr "Guam"
+msgstr "Durham"
 
 #. Name for GB-EAL
-#, fuzzy
 msgid "Ealing"
-msgstr "Mali"
+msgstr "Ealing"
 
 #. Name for GB-EAY
-#, fuzzy
 msgid "East Ayrshire"
-msgstr "East Timor"
+msgstr "Východní Ayrshire"
 
 #. Name for GB-EDH
 msgid "Edinburgh, City of"
-msgstr ""
+msgstr "Edinburgh"
 
 #. Name for GB-EDU
 msgid "East Dunbartonshire"
-msgstr ""
+msgstr "Východní Dunbartonshire"
 
 #. Name for GB-ELN
-#, fuzzy
 msgid "East Lothian"
-msgstr "Estonia"
+msgstr "Východní Lothian"
 
 #. Name for GB-ELS
 msgid "Eilean Siar"
-msgstr ""
+msgstr "Vnější Hebridy"
 
 #. Name for GB-ENF
 msgid "Enfield"
-msgstr ""
+msgstr "Enfield"
 
 #. Name for GB-ENG
-#, fuzzy
 msgid "England"
-msgstr "Rhode Island"
+msgstr "Anglie"
 
 #. Name for GB-ERW
 msgid "East Renfrewshire"
-msgstr ""
+msgstr "Východní Renfrewshire"
 
 #. Name for GB-ERY
 msgid "East Riding of Yorkshire"
@@ -6498,11 +6446,11 @@ msgstr ""
 
 #. Name for GB-ESS
 msgid "Essex"
-msgstr ""
+msgstr "Essex"
 
 #. Name for GB-ESX
 msgid "East Sussex"
-msgstr ""
+msgstr "Východní Sussex"
 
 #. Name for GB-FAL
 msgid "Falkirk"
@@ -6510,139 +6458,131 @@ msgstr "Falkirk"
 
 #. Name for GB-FIF
 msgid "Fife"
-msgstr ""
+msgstr "Fife"
 
 #. Name for GB-FLN
 msgid "Flintshire [Sir y Fflint GB-FFL]"
-msgstr ""
+msgstr "Flintshire [Sir y Fflint]"
 
 #. Name for GB-FMO
-#, fuzzy
 msgid "Fermanagh and Omagh"
-msgstr "Germany"
+msgstr ""
 
 #. Name for GB-GAT
 msgid "Gateshead"
-msgstr ""
+msgstr "Gateshead"
 
 #. Name for GB-GLG
 msgid "Glasgow City"
-msgstr ""
+msgstr "Glasgow"
 
 #. Name for GB-GLS
 msgid "Gloucestershire"
-msgstr ""
+msgstr "Gloucestershire"
 
 #. Name for GB-GRE
-#, fuzzy
 msgid "Greenwich"
-msgstr "Greece"
+msgstr "Greenwich"
 
 #. Name for GB-GWN
 msgid "Gwynedd"
-msgstr ""
+msgstr "Gwynedd"
 
 #. Name for GB-HAL
 msgid "Halton"
-msgstr ""
+msgstr "Halton"
 
 #. Name for GB-HAM
-#, fuzzy
 msgid "Hampshire"
-msgstr "New Hampshire"
+msgstr "Hampshire"
 
 #. Name for GB-HAV
 msgid "Havering"
-msgstr ""
+msgstr "Havering"
 
 #. Name for GB-HCK
 msgid "Hackney"
-msgstr ""
+msgstr "Hackney"
 
 #. Name for GB-HEF
-#, fuzzy
 msgid "Herefordshire"
-msgstr "Chile"
+msgstr "Herefordshire"
 
 #. Name for GB-HIL
 msgid "Hillingdon"
-msgstr ""
+msgstr "Hillingdon"
 
 #. Name for GB-HLD
-#, fuzzy
 msgid "Highland"
-msgstr "Finland"
+msgstr "Highland"
 
 #. Name for GB-HMF
 msgid "Hammersmith and Fulham"
-msgstr ""
+msgstr "Hammersmith a Fulham"
 
 #. Name for GB-HNS
 msgid "Hounslow"
-msgstr ""
+msgstr "Hounslow"
 
 #. Name for GB-HPL
 msgid "Hartlepool"
-msgstr ""
+msgstr "Hartlepool"
 
 #. Name for GB-HRT
 msgid "Hertfordshire"
-msgstr ""
+msgstr "Hertfordshire"
 
 #. Name for GB-HRW
 msgid "Harrow"
-msgstr ""
+msgstr "Harrow"
 
 #. Name for GB-HRY
-#, fuzzy
 msgid "Haringey"
-msgstr "Maine"
+msgstr "Haringey"
 
 #. Name for GB-IOS
 msgid "Isles of Scilly"
-msgstr ""
+msgstr "ostrovy Scilly"
 
 #. Name for GB-IOW
 msgid "Isle of Wight"
-msgstr ""
+msgstr "ostrov Wight"
 
 #. Name for GB-ISL
-#, fuzzy
 msgid "Islington"
-msgstr "Washington"
+msgstr "Islington"
 
 #. Name for GB-IVC
 msgid "Inverclyde"
-msgstr ""
+msgstr "Inverclyde"
 
 #. Name for GB-KEC
 msgid "Kensington and Chelsea"
-msgstr ""
+msgstr "Kensington a Chelsea"
 
 #. Name for GB-KEN
 msgid "Kent"
 msgstr "Kent"
 
 #. Name for GB-KHL
-#, fuzzy
 msgid "Kingston upon Hull"
-msgstr "Kingston"
+msgstr ""
 
 #. Name for GB-KIR
 msgid "Kirklees"
-msgstr ""
+msgstr "Kirklees"
 
 #. Name for GB-KTT
 msgid "Kingston upon Thames"
-msgstr ""
+msgstr "Kingston"
 
 #. Name for GB-KWL
 msgid "Knowsley"
-msgstr ""
+msgstr "Knowsley"
 
 #. Name for GB-LAN
 msgid "Lancashire"
-msgstr ""
+msgstr "Lancashire"
 
 #. Name for GB-LBC
 msgid "Lisburn and Castlereagh"
@@ -6650,54 +6590,51 @@ msgstr ""
 
 #. Name for GB-LBH
 msgid "Lambeth"
-msgstr ""
+msgstr "Lambeth"
 
 #. Name for GB-LCE
-#, fuzzy
 msgid "Leicester"
-msgstr "Liechtenstein"
+msgstr "Leicester"
 
 #. Name for GB-LDS
-#, fuzzy
 msgid "Leeds"
-msgstr "Témata"
+msgstr "Leeds"
 
 #. Name for GB-LEC
 msgid "Leicestershire"
-msgstr ""
+msgstr "Leicestershire"
 
 #. Name for GB-LEW
 msgid "Lewisham"
-msgstr ""
+msgstr "Lewisham"
 
 #. Name for GB-LIN
 msgid "Lincolnshire"
-msgstr ""
+msgstr "Lincolnshire"
 
 #. Name for GB-LIV
 msgid "Liverpool"
-msgstr ""
+msgstr "Liverpool"
 
 #. Name for GB-LND
 msgid "London, City of"
-msgstr "Londýn, město"
+msgstr "Londýn"
 
 #. Name for GB-LUT
 msgid "Luton"
-msgstr ""
+msgstr "Luton"
 
 #. Name for GB-MAN, Name for JM-12
-#, fuzzy
 msgid "Manchester"
-msgstr "Maine"
+msgstr "Manchester"
 
 #. Name for GB-MDB
 msgid "Middlesbrough"
-msgstr ""
+msgstr "Middlesbrough"
 
 #. Name for GB-MDW
 msgid "Medway"
-msgstr ""
+msgstr "Medway"
 
 #. Name for GB-MEA
 msgid "Mid and East Antrim"
@@ -6705,45 +6642,39 @@ msgstr ""
 
 #. Name for GB-MIK
 msgid "Milton Keynes"
-msgstr ""
+msgstr "Milton Keynes"
 
 #. Name for GB-MLN
-#, fuzzy
 msgid "Midlothian"
-msgstr "Michigan"
+msgstr "Střední Lothian"
 
 #. Name for GB-MON
 msgid "Monmouthshire [Sir Fynwy GB-FYN]"
-msgstr ""
+msgstr "Monmouthshire [Sir Fynwy]"
 
 #. Name for GB-MRT
-#, fuzzy
 msgid "Merton"
-msgstr "Vermont"
+msgstr "Merton"
 
 #. Name for GB-MRY
-#, fuzzy
 msgid "Moray"
-msgstr "Norway"
+msgstr "Moray"
 
 #. Name for GB-MTY
 msgid "Merthyr Tydfil [Merthyr Tudful GB-MTU]"
-msgstr ""
+msgstr "Merthyr Tydfil [Merthyr Tudful]"
 
 #. Name for GB-MUL
-#, fuzzy
 msgid "Mid-Ulster"
-msgstr "Western Sahara"
+msgstr ""
 
 #. Name for GB-NAY
-#, fuzzy
 msgid "North Ayrshire"
-msgstr "South Africa"
+msgstr "Severní Ayrshire"
 
 #. Name for GB-NBL
-#, fuzzy
 msgid "Northumberland"
-msgstr "North Carolina"
+msgstr "Northumberland"
 
 #. Name for GB-NEL
 msgid "North East Lincolnshire"
@@ -6751,88 +6682,83 @@ msgstr ""
 
 #. Name for GB-NET
 msgid "Newcastle upon Tyne"
-msgstr ""
+msgstr "Newcastle"
 
 #. Name for GB-NFK
 msgid "Norfolk"
 msgstr "Norfolk"
 
 #. Name for GB-NGM
-#, fuzzy
 msgid "Nottingham"
-msgstr "Wyoming"
+msgstr "Nottingham"
 
 #. Name for GB-NIR
-#, fuzzy
 msgid "Northern Ireland"
-msgstr "New Zealand"
+msgstr "Severní Irsko"
 
 #. Name for GB-NLK
 msgid "North Lanarkshire"
-msgstr ""
+msgstr "Severní Lanarkshire"
 
 #. Name for GB-NLN
 msgid "North Lincolnshire"
-msgstr ""
+msgstr "Severní Lincolnshire"
 
 #. Name for GB-NMD
 msgid "Newry, Mourne and Down"
-msgstr ""
+msgstr "Newry, Mourne a Down"
 
 #. Name for GB-NNH
-#, fuzzy
 msgid "North Northamptonshire"
-msgstr "New Hampshire"
+msgstr "Severní Northamptonshire"
 
 #. Name for GB-NSM
-#, fuzzy
 msgid "North Somerset"
-msgstr "North Dakota"
+msgstr "Severní Somerset"
 
 #. Name for GB-NTL
 msgid "Neath Port Talbot [Castell-nedd Port Talbot GB-CTL]"
-msgstr ""
+msgstr "Neath Port Talbot [Castell-nedd Port Talbot]"
 
 #. Name for GB-NTT
 msgid "Nottinghamshire"
-msgstr ""
+msgstr "Nottinghamshire"
 
 #. Name for GB-NTY
 msgid "North Tyneside"
-msgstr ""
+msgstr "Severní Tyneside"
 
 #. Name for GB-NWM
 msgid "Newham"
-msgstr ""
+msgstr "Newham"
 
 #. Name for GB-NWP
 msgid "Newport [Casnewydd GB-CNW]"
-msgstr ""
+msgstr "Newport [Casnewydd]"
 
 #. Name for GB-NYK
 msgid "North Yorkshire"
-msgstr ""
+msgstr "Severní Yorkshire"
 
 #. Name for GB-OLD
 msgid "Oldham"
-msgstr ""
+msgstr "Oldham"
 
 #. Name for GB-ORK
-#, fuzzy
 msgid "Orkney Islands"
-msgstr "Faroe Islands"
+msgstr "Orkneje"
 
 #. Name for GB-OXF
 msgid "Oxfordshire"
-msgstr ""
+msgstr "Oxfordshire"
 
 #. Name for GB-PEM
 msgid "Pembrokeshire [Sir Benfro GB-BNF]"
-msgstr ""
+msgstr "Pembrokeshire [Sir Benfro]"
 
 #. Name for GB-PKN
 msgid "Perth and Kinross"
-msgstr ""
+msgstr "Perth a Kinross"
 
 #. Name for GB-PLY
 msgid "Plymouth"
@@ -6844,11 +6770,11 @@ msgstr "Portsmouth"
 
 #. Name for GB-POW
 msgid "Powys"
-msgstr ""
+msgstr "Powys"
 
 #. Name for GB-PTE
 msgid "Peterborough"
-msgstr ""
+msgstr "Peterborough"
 
 #. Name for GB-RCC
 msgid "Redcar and Cleveland"
@@ -6856,194 +6782,179 @@ msgstr ""
 
 #. Name for GB-RCH
 msgid "Rochdale"
-msgstr ""
+msgstr "Rochdale"
 
 #. Name for GB-RCT
 msgid "Rhondda Cynon Taff [Rhondda CynonTaf]"
-msgstr ""
+msgstr "Rhondda Cynon Taff [Rhondda CynonTaf]"
 
 #. Name for GB-RDB
 msgid "Redbridge"
-msgstr ""
+msgstr "Redbridge"
 
 #. Name for GB-RDG
 msgid "Reading"
-msgstr ""
+msgstr "Reading"
 
 #. Name for GB-RFW
-#, fuzzy
 msgid "Renfrewshire"
-msgstr "Chile"
+msgstr "Renfrewshire"
 
 #. Name for GB-RIC
 msgid "Richmond upon Thames"
-msgstr ""
+msgstr "Richmond"
 
 #. Name for GB-ROT
 msgid "Rotherham"
-msgstr ""
+msgstr "Rotherham"
 
 #. Name for GB-RUT
-#, fuzzy
 msgid "Rutland"
-msgstr "Bhutan"
+msgstr "Rutland"
 
 #. Name for GB-SAW
 msgid "Sandwell"
-msgstr ""
+msgstr "Sandwell"
 
 #. Name for GB-SAY
-#, fuzzy
 msgid "South Ayrshire"
-msgstr "South Africa"
+msgstr "Jižní Ayrshire"
 
 #. Name for GB-SCB
 msgid "Scottish Borders"
 msgstr ""
 
 #. Name for GB-SCT
-#, fuzzy
 msgid "Scotland"
-msgstr "Poland"
+msgstr "Skotsko"
 
 #. Name for GB-SFK
 msgid "Suffolk"
-msgstr ""
+msgstr "Suffolk"
 
 #. Name for GB-SFT
 msgid "Sefton"
-msgstr ""
+msgstr "Sefton"
 
 #. Name for GB-SGC
 msgid "South Gloucestershire"
-msgstr ""
+msgstr "Jižní Gloucestershire"
 
 #. Name for GB-SHF
 msgid "Sheffield"
-msgstr ""
+msgstr "Sheffield"
 
 #. Name for GB-SHN
-#, fuzzy
 msgid "St. Helens"
-msgstr "Saint Helena"
+msgstr "St. Helens"
 
 #. Name for GB-SHR
 msgid "Shropshire"
-msgstr ""
+msgstr "Shropshire"
 
 #. Name for GB-SKP
 msgid "Stockport"
-msgstr ""
+msgstr "Stockport"
 
 #. Name for GB-SLF
-#, fuzzy
 msgid "Salford"
-msgstr "Samoa"
+msgstr "Salford"
 
 #. Name for GB-SLG
 msgid "Slough"
-msgstr ""
+msgstr "Slough"
 
 #. Name for GB-SLK
 msgid "South Lanarkshire"
-msgstr ""
+msgstr "Jižní Lanarkshire"
 
 #. Name for GB-SND
-#, fuzzy
 msgid "Sunderland"
-msgstr "Norfolk Island"
+msgstr "Sunderland"
 
 #. Name for GB-SOL
 msgid "Solihull"
-msgstr ""
+msgstr "Solihull"
 
 #. Name for GB-SOM
-#, fuzzy
 msgid "Somerset"
-msgstr "Israel"
+msgstr "Somerset"
 
 #. Name for GB-SOS
 msgid "Southend-on-Sea"
-msgstr ""
+msgstr "Southend-on-Sea"
 
 #. Name for GB-SRY
-#, fuzzy
 msgid "Surrey"
-msgstr "Turkey"
+msgstr "Surrey"
 
 #. Name for GB-STE
 msgid "Stoke-on-Trent"
-msgstr ""
+msgstr "Stoke-on-Trent"
 
 #. Name for GB-STG
 msgid "Stirling"
-msgstr ""
+msgstr "Stirling"
 
 #. Name for GB-STH
-#, fuzzy
 msgid "Southampton"
-msgstr "Poland"
+msgstr "Southampton"
 
 #. Name for GB-STN
 msgid "Sutton"
-msgstr ""
+msgstr "Sutton"
 
 #. Name for GB-STS
 msgid "Staffordshire"
-msgstr ""
+msgstr "Staffordshire"
 
 #. Name for GB-STT
 msgid "Stockton-on-Tees"
-msgstr ""
+msgstr "Stockton-on-Tees"
 
 #. Name for GB-STY
 msgid "South Tyneside"
-msgstr ""
+msgstr "Jižní Tyneside"
 
 #. Name for GB-SWA
-#, fuzzy
 msgid "Swansea [Abertawe GB-ATA]"
-msgstr "Senegal"
+msgstr "Swansea [Abertawe]"
 
 #. Name for GB-SWD
-#, fuzzy
 msgid "Swindon"
-msgstr "Swaziland"
+msgstr "Swindon"
 
 #. Name for GB-SWK
-#, fuzzy
 msgid "Southwark"
-msgstr "South Dakota"
+msgstr "Southwark"
 
 #. Name for GB-TAM
 msgid "Tameside"
-msgstr ""
+msgstr "Tameside"
 
 #. Name for GB-TFW
 msgid "Telford and Wrekin"
-msgstr ""
+msgstr "Telford a Wrekin"
 
 #. Name for GB-THR
 msgid "Thurrock"
-msgstr ""
+msgstr "Thurrock"
 
 #. Name for GB-TOB
-#, fuzzy
 msgid "Torbay"
-msgstr "Norway"
+msgstr "Torbay"
 
 #. Name for GB-TOF
-#, fuzzy
 msgid "Torfaen [Tor-faen]"
-msgstr "Jordan"
+msgstr "Torfaen [Tor-faen]"
 
 #. Name for GB-TRF
 msgid "Trafford"
-msgstr ""
+msgstr "Trafford"
 
 #. Name for GB-TWH
 msgid "Tower Hamlets"
-msgstr ""
+msgstr "Tower Hamlets"
 
 #. Name for GB-VGL
 msgid "Vale of Glamorgan, The [Bro Morgannwg GB-BMG]"
@@ -7051,103 +6962,95 @@ msgstr ""
 
 #. Name for GB-WAR
 msgid "Warwickshire"
-msgstr ""
+msgstr "Warwickshire"
 
 #. Name for GB-WBK
 msgid "West Berkshire"
-msgstr ""
+msgstr "Západní Berkshire"
 
 #. Name for GB-WDU
 msgid "West Dunbartonshire"
-msgstr ""
+msgstr "Západní Dunbartonshire"
 
 #. Name for GB-WFT
 msgid "Waltham Forest"
-msgstr ""
+msgstr "Waltham Forest"
 
 #. Name for GB-WGN
-#, fuzzy
 msgid "Wigan"
-msgstr "Michigan"
+msgstr "Wigan"
 
 #. Name for GB-WIL
 msgid "Wiltshire"
-msgstr ""
+msgstr "Wiltshire"
 
 #. Name for GB-WKF
-#, fuzzy
 msgid "Wakefield"
-msgstr "Faroe Islands"
+msgstr "Wakefield"
 
 #. Name for GB-WLL
 msgid "Walsall"
-msgstr ""
+msgstr "Walsall"
 
 #. Name for GB-WLN
 msgid "West Lothian"
-msgstr ""
+msgstr "Západní Lothian"
 
 #. Name for GB-WLS
 msgid "Wales [Cymru GB-CYM]"
-msgstr ""
+msgstr "Wales [Cymru]"
 
 #. Name for GB-WLV
 msgid "Wolverhampton"
-msgstr ""
+msgstr "Wolverhampton"
 
 #. Name for GB-WND
 msgid "Wandsworth"
-msgstr ""
+msgstr "Wandsworth"
 
 #. Name for GB-WNH
-#, fuzzy
 msgid "West Northamptonshire"
-msgstr "New Hampshire"
+msgstr "Západní Northamptonshire"
 
 #. Name for GB-WNM
 msgid "Windsor and Maidenhead"
-msgstr ""
+msgstr "Windsor a Maidenhead"
 
 #. Name for GB-WOK
-#, fuzzy
 msgid "Wokingham"
-msgstr "Wyoming"
+msgstr "Wokingham"
 
 #. Name for GB-WOR
 msgid "Worcestershire"
-msgstr ""
+msgstr "Worcestershire"
 
 #. Name for GB-WRL
 msgid "Wirral"
-msgstr ""
+msgstr "Wirral"
 
 #. Name for GB-WRT
-#, fuzzy
 msgid "Warrington"
-msgstr "Washington"
+msgstr "Warrington"
 
 #. Name for GB-WRX
 msgid "Wrexham [Wrecsam GB-WRC]"
-msgstr ""
+msgstr "Wrexham [Wrecsam]"
 
 #. Name for GB-WSM
-#, fuzzy
 msgid "Westminster"
-msgstr "Western Sahara"
+msgstr "Westminster"
 
 #. Name for GB-WSX
 msgid "West Sussex"
-msgstr ""
+msgstr "Západní Sussex"
 
 #. Name for GB-YOR
-#, fuzzy
 msgid "York"
-msgstr "New York"
+msgstr "York"
 
 #. Name for GB-ZET
-#, fuzzy
 msgid "Shetland Islands"
-msgstr "Solomon Islands"
+msgstr "Shetlandy"
 
 #. Name for GD-10
 #, fuzzy
@@ -7205,9 +7108,8 @@ msgid "Samegrelo-Zemo Svaneti"
 msgstr ""
 
 #. Name for GE-TB
-#, fuzzy
 msgid "Tbilisi"
-msgstr "KMail"
+msgstr ""
 
 #. Name for GH-AA
 msgid "Greater Accra"
@@ -10103,9 +10005,8 @@ msgid "Kiambu"
 msgstr "Hamburg"
 
 #. Name for KE-14
-#, fuzzy
 msgid "Kilifi"
-msgstr "KMail"
+msgstr ""
 
 #. Name for KE-15
 msgid "Kirinyaga"
@@ -12334,9 +12235,8 @@ msgid "Călărași"
 msgstr ""
 
 #. Name for MD-CM
-#, fuzzy
 msgid "Cimișlia"
-msgstr "KMail"
+msgstr ""
 
 #. Name for MD-CR
 msgid "Criuleni"
@@ -12921,9 +12821,8 @@ msgid "Kruševo"
 msgstr ""
 
 #. Name for MK-506
-#, fuzzy
 msgid "Mogila"
-msgstr "KMail"
+msgstr ""
 
 #. Name for MK-507
 #, fuzzy
@@ -13121,9 +13020,8 @@ msgid "Gao"
 msgstr "Gabon"
 
 #. Name for ML-8
-#, fuzzy
 msgid "Kidal"
-msgstr "KMail"
+msgstr ""
 
 #. Name for ML-9
 #, fuzzy
@@ -13177,9 +13075,8 @@ msgid "Kayah"
 msgstr "Kenya"
 
 #. Name for MM-13
-#, fuzzy
 msgid "Kayin"
-msgstr "KMail"
+msgstr ""
 
 #. Name for MM-14
 #, fuzzy
@@ -13389,9 +13286,8 @@ msgid "Bormla"
 msgstr "Georgia"
 
 #. Name for MT-07
-#, fuzzy
 msgid "Dingli"
-msgstr "KMail"
+msgstr ""
 
 #. Name for MT-08
 #, fuzzy
@@ -16201,9 +16097,8 @@ msgid "Tulcea"
 msgstr ""
 
 #. Name for RO-TM
-#, fuzzy
 msgid "Timiș"
-msgstr "KMail"
+msgstr ""
 
 #. Name for RO-TR
 #, fuzzy
@@ -18182,9 +18077,8 @@ msgid "Košický kraj"
 msgstr "Košický kraj"
 
 #. Name for SK-NI
-#, fuzzy
 msgid "Nitriansky kraj"
-msgstr "Alaska"
+msgstr "Nitranský kraj"
 
 #. Name for SK-PV
 msgid "Prešovský kraj"
@@ -18196,7 +18090,7 @@ msgstr "Trnavský kraj"
 
 #. Name for SK-TC
 msgid "Trenčiansky kraj"
-msgstr ""
+msgstr "Trenčínský kraj"
 
 #. Name for SK-ZI
 msgid "Žilinský kraj"
@@ -19538,9 +19432,8 @@ msgid "Mardin"
 msgstr "Maine"
 
 #. Name for TR-48
-#, fuzzy
 msgid "Muğla"
-msgstr "KMail"
+msgstr ""
 
 #. Name for TR-49
 msgid "Muş"
@@ -19677,9 +19570,8 @@ msgid "Karabük"
 msgstr "Kansas"
 
 #. Name for TR-79
-#, fuzzy
 msgid "Kilis"
-msgstr "KMail"
+msgstr ""
 
 #. Name for TR-80
 #, fuzzy
@@ -20999,10 +20891,8 @@ msgid "Virginia"
 msgstr "Virginia"
 
 #. Name for US-VI
-#, fuzzy
-#| msgid "Virgin Islands"
 msgid "Virgin Islands, U.S."
-msgstr "Panenské ostrovy"
+msgstr "Panenské ostrovy, Americké"
 
 #. Name for US-VT
 msgid "Vermont"
